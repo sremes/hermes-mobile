@@ -1,3 +1,8 @@
+ > [!WARNING]
+> **Deprecated and archived:** this project is no longer the recommended way to use Hermes on mobile. Use the official **[Hermes Agent app for Android and iOS](https://hermesagent.com/mobile)** from Nous Research instead.
+>
+> This repository is retained as a historical reference and is not actively maintained. It should not be expected to receive bug fixes, dependency updates, or new features.
+
 # Hermes Mobile
 
 Hermes Agent as an installable web app for Android Chrome. It is the Hermes
